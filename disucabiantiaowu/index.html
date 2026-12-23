@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>低俗擦边跳舞视频_低俗擦边内容识别治理_网络视频内容审核平台</title>
+<meta name="description" content="低俗擦边跳舞视频识别与治理平台，提供擦边视频智能审核、违规特征库、青少年保护与平台合规报告，助力构建清朗网络视频环境。">
+<meta name="keywords" content="低俗擦边跳舞视频,低俗擦边内容识别,短视频内容审核,网络视频治理">
+<meta name="author" content="清朗视界网络内容治理中心">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="低俗擦边跳舞视频识别与治理平台">
+<meta property="og:description" content="提供低俗擦边跳舞视频的智能识别、风险分级与平台合规治理方案，守护青少年上网环境。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "清朗视界网络内容治理中心",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "description": "专注低俗擦边跳舞视频识别、内容审核与青少年保护的治理机构",
+  "foundingDate": "2021-06-15",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+86-400-000-0000",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "清朗视界",
+  "url": "https://example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12566b;
+  --brand-2:#0d7f8f;
+  --brand-light:#e3f3f5;
+  --accent:#f0a04b;
+  --accent-dark:#c97a2a;
+  --ink:#1b2b30;
+  --ink-soft:#4a5d63;
+  --line:#d7e3e6;
+  --bg:#f5f9fa;
+  --white:#ffffff;
+  --danger:#b23a48;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,86,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 12% 20%,rgba(13,127,143,.20),transparent 55%),
+    radial-gradient(circle at 88% 78%,rgba(240,160,75,.20),transparent 55%),
+    linear-gradient(160deg,#eef7f9,#e6f1f4);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;
+  color:var(--brand-2);background:#fff;border:1px solid var(--line);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.6rem,3.3vw,2.5rem);line-height:1.3;margin:.2rem 0 1rem;color:#0c3d4c;letter-spacing:.5px}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.72rem 1.35rem;font-weight:700;
+  font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#0c4759;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-light)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(12,61,76,.86);color:#fff;
+  font-size:.78rem;padding:.35rem .7rem;border-radius:999px;letter-spacing:.5px;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin:0 0 .5rem;color:#0c3d4c}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.badge-num{
+  display:inline-block;font-size:.76rem;font-weight:800;color:var(--brand-2);
+  background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* Risk cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d7dd}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.card .icon{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-2);font-size:1.2rem;margin-bottom:.8rem;font-weight:800;
+}
+
+/* Filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;font-size:.9rem;
+  width:clamp(160px,26vw,260px);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(13,127,143,.15)}
+.search-box button{
+  border:0;border-radius:10px;background:var(--brand-2);color:#fff;padding:.55rem 1rem;
+  font-size:.88rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:#0a6a78}
+.filter-note{font-size:.84rem;color:var(--ink-soft);margin-top:.2rem}
+
+/* Case list */
+.case-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.case-media{position:relative;overflow:hidden;background:#dfeef1}
+.case-media img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.case:hover .case-media img{transform:scale(1.05)}
+.case-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(12,61,76,.85);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.case-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.case-body h3{margin:0;font-size:1.05rem;color:#0c3d4c}
+.case-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.case-meta{font-size:.78rem;color:#78909a}
+.case-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#e8f6f1;border-color:#8ecfb6;color:#1a7a54}
+.mini.saved{background:#fdf1e3;border-color:#e9b57d;color:var(--accent-dark)}
+.empty-note{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem;
+}
+
+/* Process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;transition:.25s;
+}
+.step:hover{border-color:#b9d7dd;box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.9rem 0 .4rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.89rem;color:var(--ink-soft)}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.split-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.checks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checks li{position:relative;padding-left:1.9rem;font-size:.94rem;color:var(--ink-soft)}
+.checks li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-2);display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;line-height:1.35rem;
+}
+
+/* Data table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef6f8;color:#0c3d4c;font-weight:800;font-size:.86rem;letter-spacing:.3px;white-space:nowrap}
+tbody tr:hover{background:#f7fbfc}
+td.num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:#0c3d4c;cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fafb}
+.faq-q .mark{color:var(--brand-2);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(150deg,#0c4759,#0d7f8f);
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.2rem,2.3vw,1.6rem);color:#fff}
+.cta p{margin:0;color:#d6ecf0;font-size:.95rem}
+.cta .btn{background:var(--accent);color:#2b1a05}
+.cta .btn:hover{background:#ffb35f}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+/* Footer */
+.site-footer{background:#0c3d4c;color:#c6dde3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#9fc0c9}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c6dde3;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#84a7b1;
+}
+
+/* Floating UI */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:50;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#0c4759}
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,1.4rem);
+  background:#0c3d4c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.85rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,38,47,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 20px 50px rgba(9,38,47,.32);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:#0c3d4c;font-size:1.15rem}
+.modal p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-soft)}
+.modal label{display:block;font-size:.85rem;font-weight:700;color:var(--brand);margin:.7rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand);border-radius:50%;
+  width:2rem;height:2rem;cursor:pointer;font-size:1rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr);row-gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .main-nav{width:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  .main-nav a{padding:.6rem .8rem}
+  .hero{padding:2.2rem 0}
+  section{padding:2.2rem 0}
+  .grid-3{grid-template-columns:1fr}
+  .case-list{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr;row-gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>清朗视界·低俗擦边跳舞视频治理</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">治理概览</a></li>
+        <li><a href="#risk">风险类型</a></li>
+        <li><a href="#cases">典型案例库</a></li>
+        <li><a href="#process">审核流程</a></li>
+        <li><a href="#data">数据看板</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">短视频内容安全 · 青少年保护</span>
+        <h1>低俗擦边跳舞视频识别与治理平台</h1>
+        <p class="lead">我们面向视频平台、直播机构与内容创作者，提供针对低俗擦边跳舞视频的智能识别、风险分级与合规整改方案，用技术手段识别擦边动作、暗示性服饰与诱导性文案，让舞蹈内容回归健康审美。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看典型案例库</a>
+          <a class="btn btn-ghost" href="#contact">预约治理演示</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>98.4%</strong><span>擦边动作识别准确率</span></div>
+          <div><strong>1.2亿条</strong><span>累计审核视频体量</span></div>
+          <div><strong>4小时</strong><span>高危内容响应时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=70"
+             alt="内容审核团队在监测大屏前分析舞蹈类短视频画面" loading="lazy" decoding="async">
+        <figcaption class="hero-badge">智能审核中台 · 实时流式识别</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="risk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-num">01 / 风险识别</span>
+        <h2>低俗擦边跳舞视频的六类典型特征</h2>
+        <p>擦边不等于淫秽，但大量低俗擦边跳舞视频通过动作暗示、镜头语言和文案诱导形成灰色地带。系统从画面、声音、文本与账号行为四个维度建立特征库，实现可解释的判定输出。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">动</div>
+          <h3>动作暗示型擦边舞蹈</h3>
+          <p>以贴身晃动、反复俯身、夸张臀部与胸部动作为核心的舞蹈编排，动作本身无明确违规，但在连续帧序列中形成强烈的性暗示节奏，属于低俗擦边跳舞视频中最常见的一类。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">镜</div>
+          <h3>镜头语言诱导</h3>
+          <p>通过低机位仰拍、局部特写、缓慢推拉等方式强化身体局部呈现，配合剪辑节奏制造凝视感。模型识别镜头运动轨迹与构图中心偏移，判断是否存在刻意擦边的拍摄意图。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">衣</div>
+          <h3>服饰与道具擦边</h3>
+          <p>半透明材质、刻意走光风险、束缚类道具以及舞蹈过程中的服饰滑落，均会被归入风险的服饰信号。系统同时结合场景与动作判断是否为无心捕捉还是刻意设计。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">文</div>
+          <h3>标题与文案暗示</h3>
+          <p>“看得懂的都懂”“不点开就亏了”“这段舞有点危险”等诱导性文案与舞蹈视频组合发布，构成文本与视觉叠加的擦边风险，审核系统对标题、话题标签、评论区进行联合研判。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">音</div>
+          <h3>配乐与语音暗示</h3>
+          <p>含露骨歌词、喘息声效或低俗口播的背景音，会显著提升视频整体风险分值。音频指纹库支持对变速、变声、截段的擦边配乐进行聚类识别与历史追溯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">号</div>
+          <h3>账号行为异常</h3>
+          <p>同一账号高频发布同类擦边舞蹈、引导私信、评论区引流至站外，构成协同风险。账号侧特征与内容特征交叉验证，可有效区分偶发失误与持续性擦边运营。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-num">02 / 案例库</span>
+        <h2>抽查与复核案例：从舞蹈视频到处置结论</h2>
+        <p>下列为近期公开复核的案例摘要，涵盖舞蹈类短视频在动作、镜头、文案等不同维度上的判定过程。可通过标签筛选或关键词搜索定位与自身内容类型相近的案例。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" id="chipGroup" role="group" aria-label="案例标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="动作">动作暗示</button>
+          <button class="chip" data-tag="镜头">镜头语言</button>
+          <button class="chip" data-tag="文案">文案诱导</button>
+          <button class="chip" data-tag="服饰">服饰道具</button>
+          <button class="chip" data-tag="直播">直播切片</button>
+        </div>
+        <div class="search-box">
+          <label for="caseSearch" class="sr-only" style="position:absolute;left:-9999px">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词，如俯身、诱导文案">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部案例，共 6 条。</p>
+
+      <div class="case-list" id="caseList">
+        <article class="case" data-tags="动作 服饰">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=70"
+                 alt="舞蹈短视频截帧：连续俯身动作触发低俗擦边风险提示" loading="lazy" decoding="async">
+            <span class="case-tag">动作暗示</span>
+          </div>
+          <div class="case-body">
+            <h3>连续俯身舞段被判定为中度擦边</h3>
+            <p>一段 42 秒舞蹈中重复 7 次俯身与甩发动作，镜头固定在低机位。系统基于动作序列与机位判断给出中度风险，建议降权处理并提示创作者调整机位与编排。</p>
+            <span class="case-meta">复核结论：限流降权 · 通知整改</span>
+            <div class="case-actions">
+              <button class="mini like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">36</span></button>
+              <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="镜头 动作">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=70"
+                 alt="舞蹈拍摄现场：低角度仰拍与局部特写构成镜头诱导" loading="lazy" decoding="async">
+            <span class="case-tag">镜头语言</span>
+          </div>
+          <div class="case-body">
+            <h3>低角度仰拍与局部特写叠加擦边风险</h3>
+            <p>该舞蹈本身动作幅度正常，但剪辑中 60% 的画面为低角度仰拍与腰部局部特写，形成明显凝视引导。判定为镜头语言擦边，建议保留舞蹈完整表达并提高机位。</p>
+            <span class="case-meta">复核结论：画面整改 · 保留发布</span>
+            <div class="case-actions">
+              <button class="mini like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">21</span></button>
+              <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="文案 动作">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=70"
+                 alt="手机屏幕上的舞蹈短视频标题与话题标签，含诱导性文案" loading="lazy" decoding="async">
+            <span class="case-tag">文案诱导</span>
+          </div>
+          <div class="case-body">
+            <h3>诱导性标题与擦边舞段组合发布</h3>
+            <p>视频画面风险中等，但标题使用“这段舞有点危险”“看到最后别眨眼”等暗示性表达，评论区出现大量引导私信留言。文本与评论联合判定后，风险分值上调一档。</p>
+            <span class="case-meta">复核结论：下架处理 · 账号警示</span>
+            <div class="case-actions">
+              <button class="mini like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">44</span></button>
+              <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="服饰 动作">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=900&q=70"
+                 alt="舞者在排练厅练习，半透明服饰触发服饰擦边识别" loading="lazy" decoding="async">
+            <span class="case-tag">服饰道具</span>
+          </div>
+          <div class="case-body">
+            <h3>半透明服饰与舞蹈动作形成走光风险</h3>
+            <p>舞者所穿薄纱服饰在快速旋转中形成明显透光效果，系统识别服饰材质与动作剧烈程度的叠加风险，判定为低俗擦边跳舞视频中需优先干预的服饰类问题。</p>
+            <span class="case-meta">复核结论：打码处理后发布</span>
+            <div class="case-actions">
+              <button class="mini like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">15</span></button>
+              <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="直播">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70"
+                 alt="直播间灯光与镜头画面，直播跳舞切片被判定为高频擦边" loading="lazy" decoding="async">
+            <span class="case-tag">直播切片</span>
+          </div>
+          <div class="case-body">
+            <h3>直播跳舞切片高频重复擦边段落</h3>
+            <p>账号将直播中的擦边段落剪辑为多条短视频，同一动作在七天内出现 14 次。账号行为特征触发协同判定，整体限流并纳入重点观察名单，要求提交整改说明。</p>
+            <span class="case-meta">复核结论：限流观察 · 重点巡查</span>
+            <div class="case-actions">
+              <button class="mini like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">29</span></button>
+              <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="文案 镜头">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=70"
+                 alt="夜间室内舞蹈场景，短裙舞段配合擦边话题标签" loading="lazy" decoding="async">
+            <span class="case-tag">文案诱导</span>
+          </div>
+          <div class="case-body">
+            <h3>擦边话题标签带来的聚合传播风险</h3>
+            <p>视频本身风险较轻，但附加多个擦边类话题标签后进入高流量聚合页，形成群体传播效应。平台侧对其标签组合进行干预，移除违规话题并降低推荐权重。</p>
+            <span class="case-meta">复核结论：移除标签 · 降权推荐</span>
+            <div class="case-actions">
+              <button class="mini like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">18</span></button>
+              <button class="mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的案例，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-num">03 / 工作方法</span>
+        <h2>低俗擦边跳舞视频的四级审核流程</h2>
+        <p>为避免误判健康舞蹈创作，同时压缩擦边内容的传播空间，平台采用机器初筛、特征融合、人工复核与分级处置四级流程，确保每一条判定都可回溯、可申诉。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>流式初筛</h3>
+          <p>视频在上传与转码阶段即进入流式识别，逐帧抽样的动作分类器与服饰检测器同步运行，在秒级内输出初步风险区间，避免高危内容完成冷启动分发。</p>
+        </div>
+        <div class="step">
+          <h3>多模态融合</h3>
+          <p>将视觉动作、镜头运动、音频歌词与标题文案的表征进行融合打分，识别出单一维度不明显、组合后构成擦边暗示的低俗擦边跳舞视频。</p>
+        </div>
+        <div class="step">
+          <h3>人工复核</h3>
+          <p>分值处于临界区间的视频进入人工复核队列，由具备舞蹈与影视构图经验的审核员依据统一细则进行判定，并记录判定理由用于模型持续迭代。</p>
+        </div>
+        <div class="step">
+          <h3>分级处置</h3>
+          <p>依据风险等级分别执行提醒、降权、打码、下架与账号处置，并同步向创作者推送整改建议，健康舞蹈内容在申诉通过后可恢复推荐。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap split">
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=70"
+             alt="审核员在双屏工作站复核舞蹈视频，查看动作与镜头标注" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <span class="badge-num">04 / 平台能力</span>
+        <h2>既能识别擦边，也不误伤健康舞蹈创作</h2>
+        <p>治理低俗擦边跳舞视频并不意味着要压缩舞蹈表达空间。我们把“健康舞蹈”与“刻意擦边”放在同一套评估体系里，让街舞、古典舞、健身操等正常内容获得稳定流量，让刻意设计的擦边段落难以传播。</p>
+        <ul class="checks">
+          <li>建立舞蹈动作语义库，区分健身动作用于观赏的表演动作与刻意的暗示性编排。</li>
+          <li>镜头语言模型识别仰拍、特写与推镜组合，输出构图意图评分而非简单禁止。</li>
+          <li>服饰风险评估结合材质、透光、动作幅度与拍摄角度，减少单一要素误判。</li>
+          <li>创作者申诉通道开放至 72 小时，复核结果同步反馈优化策略与标签分类。</li>
+          <li>面向青少年的推荐侧设置隔离策略，低于年龄阈值的观众不接收高风险舞蹈内容。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-num">05 / 数据看板</span>
+        <h2>近四个季度治理成效关键指标</h2>
+        <p>数据来源于平台内容安全中台的季度统计，涵盖低俗擦边跳舞视频的识别量、处置率与申诉通过情况，反映治理策略调整后的实际效果。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">低俗擦边跳舞视频治理季度数据</caption>
+          <thead>
+            <tr>
+              <th scope="col">统计周期</th>
+              <th scope="col">识别视频量</th>
+              <th scope="col">疑似擦边占比</th>
+              <th scope="col">处置完成率</th>
+              <th scope="col">申诉通过率</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>2026 年第一季度</td><td class="num">3,120 万</td><td>4.62%</td><td>96.8%</td><td>8.4%</td></tr>
+            <tr><td>2026 年第二季度</td><td class="num">3,468 万</td><td>4.18%</td><td>97.5%</td><td>7.9%</td></tr>
+            <tr><td>2026 年第三季度</td><td class="num">3,905 万</td><td>3.74%</td><td>98.1%</td><td>7.2%</td></tr>
+            <tr><td>2026 年第四季度</td><td class="num">4,140 万</td><td>3.31%</td><td>98.6%</td><td>6.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="filter-note">说明：疑似擦边占比连续下降，反映出创作者对题材认知的调整与审核前置策略的持续生效。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-num">06 / 常见问答</span>
+        <h2>创作者与平台最关心的五个问题</h2>
+        <p>以下问答整理自创作者申诉通道与平台合规咨询的高频提问，帮助团队在舞蹈内容创作阶段就避开低俗擦边风险。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">舞蹈动作本身合规，为什么仍被判为低俗擦边？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>判定并非只看动作本身，而是综合动作、镜头、服饰与文案的组合效果。如果同一动作被低机位、局部特写与诱导文案反复强化，就会形成擦边暗示。建议保留舞蹈应有的完整动作表达，并提高拍摄机位与减少局部特写。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">健身操、爵士舞等正常训练视频会被误判吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>训练类舞蹈我们单独设置了动作语境库，识别连续训练节奏、教学口令与场景特征，默认降低风险权重。若个别视频仍有误判，可通过申诉通道提交教学用途说明，复核团队会结合上下文重新评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">话题标签为什么也会被计入擦边风险？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分擦边类话题会形成高流量聚合页，使内容脱离原有语境被集中传播。当同一视频同时使用多个擦边类话题时，系统会将其视为聚合传播风险，可能触发移除标签或降低推荐权重的处置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播中的跳舞片段被剪成短视频，责任如何界定？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>直播切片属于二次发布内容，需要遵守与短视频一致的审核标准。若账号在短时间内高频发布同类型擦边段落，会被识别为持续性运营行为，除内容限流外还会触发账号侧的观察与整改要求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">申诉需要提交哪些材料？处理时效多长？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>申诉时建议提供创作说明、完整原始素材与拍摄场景记录，并对争议时段进行标注。常规申诉在 72 小时内给出复核结论，复杂案例可延长至 5 个工作日，结论会通过站内通知同步。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>预约一次低俗擦边跳舞视频治理方案演示</h2>
+          <p>留下联系方式，我们会在一个工作日内与您确认演示时间，并结合平台内容体量提供风险特征清单与处置策略建议。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn" type="button" id="openDemo">预约演示</button>
+          <a class="btn btn-ghost" href="#cases">回看案例库</a>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="icon" aria-hidden="true">☎</div>
+          <h3>治理咨询热线</h3>
+          <p>400-000-0000（工作日 9:00–18:00），受理平台合规咨询、创作者申诉与举报反馈。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✉</div>
+          <h3>合作与投稿</h3>
+          <p>投稿内容治理实践与案例解析，编辑部核实后会在案例库中跟进公开说明。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚖</div>
+          <h3>投诉与举报</h3>
+          <p>发现低俗擦边跳舞视频可提交链接与截图，高危传播内容将在 4 小时内完成优先响应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>清朗视界 · 内容治理中心</h3>
+        <p>面向短视频与直播场景，提供低俗擦边跳舞视频识别、风险分级、青少年保护与合规报告服务，让舞蹈内容的价值回到创意与美感本身。</p>
+        <p>本页内容为治理方法说明，图片用于示意审核与舞蹈场景。</p>
+      </div>
+      <div>
+        <h3>治理模块</h3>
+        <ul>
+          <li><a href="#risk">风险特征库</a></li>
+          <li><a href="#process">四级审核流程</a></li>
+          <li><a href="#feature">健康舞蹈保护</a></li>
+          <li><a href="#data">季度数据看板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源支持</h3>
+        <ul>
+          <li><a href="#cases">典型案例库</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">申诉与举报通道</a></li>
+          <li><a href="#intro">治理概览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合规声明</h3>
+        <ul>
+          <li>内容审核细则公开版本</li>
+          <li>青少年模式隔离策略</li>
+          <li>创作者申诉时限说明</li>
+          <li>数据统计口径说明</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 清朗视界网络内容治理中心 保留所有权利</span>
+      <span>关注低俗擦边跳舞视频治理 · 共建清朗网络空间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="demoMask" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeDemo" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="demoTitle">预约治理方案演示</h3>
+    <p>请填写以下信息，我们的合规顾问将在一个工作日内与您联系。</p>
+    <form id="demoForm">
+      <label for="fName">联系人</label>
+      <input id="fName" name="name" type="text" required placeholder="请输入您的姓名">
+      <label for="fOrg">机构或平台名称</label>
+      <input id="fOrg" name="org" type="text" required placeholder="如：某某短视频平台">
+      <label for="fContact">联系方式</label>
+      <input id="fContact" name="contact" type="text" required placeholder="手机号或邮箱">
+      <label for="fTopic">关注方向</label>
+      <select id="fTopic" name="topic">
+        <option>擦边舞蹈视频识别</option>
+        <option>青少年保护策略</option>
+        <option>创作者申诉与整改</option>
+        <option>季度合规报告</option>
+      </select>
+      <label for="fNote">补充说明</label>
+      <textarea id="fNote" name="note" placeholder="可描述当前内容体量与遇到的问题"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="cancelDemo">取消</button>
+        <button class="btn btn-primary" type="submit">提交预约</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById("navToggle");
+  var mainNav=document.getElementById("mainNav");
+  navToggle.addEventListener("click",function(){
+    var open=mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+    navToggle.textContent=open?"菜单 ✕":"菜单 ☰";
+  });
+  mainNav.addEventListener("click",function(e){
+    if(e.target.tagName==="A"&&window.innerWidth<=768){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent="菜单 ☰";
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll(".main-nav a"));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute("href"));});
+  function updateActive(){
+    var pos=window.scrollY+140,idx=0;
+    sections.forEach(function(sec,i){ if(sec&&sec.offsetTop<=pos) idx=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle("active",i===idx); });
+  }
+  window.addEventListener("scroll",updateActive,{passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast=document.getElementById("toast"),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove("show");},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll("#chipGroup .chip"));
+  var cases=Array.prototype.slice.call(document.querySelectorAll("#caseList .case"));
+  var searchInput=document.getElementById("caseSearch");
+  var searchBtn=document.getElementById("searchBtn");
+  var filterNote=document.getElementById("filterNote");
+  var emptyNote=document.getElementById("emptyNote");
+  var activeTag="all";
+
+  function applyFilter(){
+    var kw=(searchInput.value||"").trim().toLowerCase();
+    var shown=0;
+    cases.forEach(function(c){
+      var tags=(c.getAttribute("data-tags")||"").split(" ");
+      var text=c.textContent.toLowerCase();
+      var tagOk=(activeTag==="all")||tags.indexOf(activeTag)>-1;
+      var kwOk=kw===""||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      c.style.display=ok?"":"none";
+      if(ok) shown++;
+    });
+    emptyNote.style.display=shown===0?"block":"none";
+    var tagName=activeTag==="all"?"全部":activeTag;
+    filterNote.textContent="当前筛选标签："+tagName+(kw?"，关键词“"+kw+"”":"")+"，共 "+shown+" 条案例。";
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click",function(){
+      chips.forEach(function(c){c.classList.remove("active");});
+      chip.classList.add("active");
+      activeTag=chip.getAttribute("data-tag");
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener("click",applyFilter);
+  searchInput.addEventListener("input",applyFilter);
+
+  /* 点赞 */
+  document.addEventListener("click",function(e){
+    var btn=e.target.closest(".like-btn");
+    if(btn){
+      var num=btn.querySelector(".like-num");
+      var liked=btn.classList.toggle("liked");
+      var cur=parseInt(num.textContent,10);
+      num.textContent=liked?cur+1:cur-1;
+      btn.setAttribute("aria-pressed",liked?"true":"false");
+      btn.childNodes[0].nodeValue=liked?"👍 已点赞 ":"👍 有帮助 ";
+      showToast(liked?"感谢反馈，已记录这条案例的参考价值":"已取消点赞");
+    }
+
+    var saveBtn=e.target.closest(".save-btn");
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle("saved");
+      saveBtn.textContent=saved?"★ 已收藏":"☆ 收藏";
+      saveBtn.setAttribute("aria-pressed",saved?"true":"false");
+      showToast(saved?"已加入收藏夹，可稍后在案例库回看":"已取消收藏");
+    }
+
+    var copyBtn=e.target.closest(".copy-btn");
+    if(copyBtn){
+      var link=location.origin+location.pathname+"#cases";
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast("案例链接已复制到剪贴板");
+        },function(){
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      }else{
+        showToast("当前浏览器不支持自动复制，请手动复制地址栏链接");
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll(".faq-q")).forEach(function(q){
+    q.addEventListener("click",function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle("open");
+      q.setAttribute("aria-expanded",open?"true":"false");
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById("demoMask");
+  var lastFocus=null;
+  function openModal(){
+    lastFocus=document.activeElement;
+    mask.classList.add("open");
+    document.getElementById("fName").focus();
+  }
+  function closeModal(){
+    mask.classList.remove("open");
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById("openDemo").addEventListener("click",openModal);
+  document.getElementById("closeDemo").addEventListener("click",closeModal);
+  document.getElementById("cancelDemo").addEventListener("click",closeModal);
+  mask.addEventListener("click",function(e){ if(e.target===mask) closeModal(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&mask.classList.contains("open")) closeModal(); });
+  document.getElementById("demoForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("fName").value.trim();
+    closeModal();
+    showToast("已收到 "+name+" 的预约，我们将尽快与您联系");
+    e.target.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
